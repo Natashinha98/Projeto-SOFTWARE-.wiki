@@ -52,7 +52,7 @@
 | **Atores** | Cliente |
 | **Pré-condição** | Cliente não ser cadastrado ainda |
 | **Pós-condição** | Cliente vira membro do programa |
-| **Fluxo principal** | 1. Cliente acessa opção "Quero ser fidelidade"<br>2. Preenche nome, CPF, data de nascimento, email<br>3. Cria senha<br>4. Sistema verifica se CPF/email já não tão cadastrados<br>5. Sistema salva dados<br>6. Sistema avisa que cadastro deu certo |
+| **Fluxo principal** | 1. Cliente acessa opção "Quero ser fidelidade"<br>2. Preenche nome, CPF, data de nascimento, email<br>3. Cria senha<br>4. Sistema verifica se CPF/email já não tão cadastrados<br>5. Sistema salva dados<br>6. Sistema avisa que cadastro deu certo e fica registrado agora no perfil dele fidelidade = sim |
 | **Fluxo alternativo** | 4a. Já tem cadastro: Sistema fala pra fazer login |
 | **Fluxo de exceção** | 5a. Erro ao salvar: Pede pra tentar de novo |
 
@@ -70,13 +70,13 @@
 | **Fluxo alternativo** | 3a. Admin quer editar/excluir: Seleciona item existente, altera ou remove |
 | **Fluxo de exceção** | 5a. Dados inválidos: Sistema pede pra corrigir |
 
-## CU-06: Gerar relatório de vendas 
+## CU-06: Gerar relatórios
 
 | Campo | Descrição |
 |-------|-----------|
 | **Identificação** | CU-06 |
 | **Nome** | Gerar relatório de vendas |
-| **Descrição** | Sistema gera relatório de vendas da sessão (automático pós-sessão OU manual se admin quiser consultar) |
+| **Descrição** | Sistema gera relatórios |
 | **Atores** | Sistema (automático), Administrador (manual) |
 | **Pré-condição** | Sessão finalizada (p/ automático) OU admin quer ver dados (p/ manual) |
 | **Pós-condição** | Relatório gerado e disponível |
@@ -112,3 +112,7 @@
 | **Fluxo principal** | 1. ANCINE envia lista<br>2. Sistema recebe<br>3. Atualiza os filmes disponíveis |
 | **Fluxo alternativo** | 2a. Lista já é a mesma: Sistema ignora e confirma |
 | **Fluxo de exceção** | 2b. Arquivo corrompido: Sistema rejeita |
+
+# Diagrama de Classes
+
+![flowchart (2)](https://github.com/user-attachments/assets/81bf9a39-dc05-4c6c-a0c4-9f594ddcb151)
