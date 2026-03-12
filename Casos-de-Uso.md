@@ -28,7 +28,21 @@
 | **Fluxo alternativo** | 4a. Comprovante inválido: Sistema não aplica desconto e avisa |
 | **Fluxo de exceção** | 4b. Erro na validação: Sistema cancela e pede pra tentar de novo |
 
-## CU-03: Usar benefícios do programa de fidelidade
+## CU-03: Cadastrar no programa de fidelidade 
+
+| Campo | Descrição |
+|-------|-----------|
+| **Identificação** | CU-04 |
+| **Nome** | Se cadastrar no programa de fidelidade |
+| **Descrição** | Cliente faz cadastro pra ganhar benefícios |
+| **Atores** | Cliente |
+| **Pré-condição** | Cliente não ser cadastrado ainda |
+| **Pós-condição** | Cliente vira membro do programa |
+| **Fluxo principal** | 1. Cliente acessa opção "Quero ser fidelidade"<br>2. Preenche nome, CPF, data de nascimento, email<br>3. Cria senha<br>4. Sistema verifica se CPF/email já não tão cadastrados<br>5. Sistema salva dados<br>6. Sistema avisa que cadastro deu certo e fica registrado agora no perfil dele fidelidade = sim |
+| **Fluxo alternativo** | 4a. Já tem cadastro: Sistema fala pra fazer login |
+| **Fluxo de exceção** | 5a. Erro ao salvar: Pede pra tentar de novo |
+
+## CU-04: Usar benefícios do programa de fidelidade
 
 | Campo | Descrição |
 |-------|-----------|
@@ -42,19 +56,7 @@
 | **Fluxo alternativo** | 2a. Compra em cima da hora: Não libera assentos premium<br>4a. Já usou ingresso grátis esse mês: Não libera outro |
 | **Fluxo de exceção** | 5a. Sistema buga na validação: Cliente tenta de novo ou fala com admin |
 
-## CU-04: Cadastrar no programa de fidelidade 
 
-| Campo | Descrição |
-|-------|-----------|
-| **Identificação** | CU-04 |
-| **Nome** | Se cadastrar no programa de fidelidade |
-| **Descrição** | Cliente faz cadastro pra ganhar benefícios |
-| **Atores** | Cliente |
-| **Pré-condição** | Cliente não ser cadastrado ainda |
-| **Pós-condição** | Cliente vira membro do programa |
-| **Fluxo principal** | 1. Cliente acessa opção "Quero ser fidelidade"<br>2. Preenche nome, CPF, data de nascimento, email<br>3. Cria senha<br>4. Sistema verifica se CPF/email já não tão cadastrados<br>5. Sistema salva dados<br>6. Sistema avisa que cadastro deu certo e fica registrado agora no perfil dele fidelidade = sim |
-| **Fluxo alternativo** | 4a. Já tem cadastro: Sistema fala pra fazer login |
-| **Fluxo de exceção** | 5a. Erro ao salvar: Pede pra tentar de novo |
 
 ## CU-05: Gerenciar filmes/salas/sessões
 
