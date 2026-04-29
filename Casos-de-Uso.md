@@ -32,7 +32,7 @@
 
 | Campo | Descrição |
 |-------|-----------|
-| **Identificação** | CU-04 |
+| **Identificação** | CU-03 |
 | **Nome** | Se cadastrar no programa de fidelidade |
 | **Descrição** | Cliente faz cadastro pra ganhar benefícios |
 | **Atores** | Cliente |
@@ -46,7 +46,7 @@
 
 | Campo | Descrição |
 |-------|-----------|
-| **Identificação** | CU-03 |
+| **Identificação** | CU-04 |
 | **Nome** | Usar fidelidade |
 | **Descrição** | Cliente cadastrado ganha vantagens (melhores assentos ou ingresso grátis) |
 | **Atores** | Cliente cadastrado |
